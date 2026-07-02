@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "strengthsmp",
+	"version": "${version}",
+	"name": "strengthsmp",
+	"description": "strengthsmp mod for fabric servers (vanilla client friendly)",
+	"authors": [
+		"zayoon0o0"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/datapack/strength-smp-datapack",
+		"sources": "https://github.com/zayoon0o0/strengthsmp"
+	},
+	"license": "GNU GPLv3",
+	"icon": "assets/strengthsmp/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.myapps.Strengthsmp"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
