@@ -31,6 +31,7 @@ public class Strengthsmp implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		LOGGER.info("try to kill.. or you'll get killed..");
+
 	}
 
 	public static Identifier id(String path) {

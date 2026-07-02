@@ -2,14 +2,16 @@
 
 ## Setup
 ### Linux/Macos
-run ```./gradlew build```
+1. run ```./gradlew build``` 
+2. then check strengthsmpmod/build/libs/ for the .jar file (the one without sources in the file name)
 
 ### Windows
-i have no idea.
+1. run ```.\gradlew.bat build```
+2. then check strengthsmpmod/build/libs/ for the .jar file (the one without sources in the file name)
 
 ## License
 
-    a simple fabric mod for strengthsmp for servers
+    a simple fabric mod for strengthsmp for servers (vanilla client friendly)
     Copyright (C) 2026  zayoon0o0
 
     This program is free software: you can redistribute it and/or modify
